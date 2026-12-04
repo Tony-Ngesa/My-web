@@ -333,6 +333,11 @@ function App() {
                     <a href="mailto:tonnyngesa93@gmail.com">
                       tonnyngesa93@gmail.com
                     </a>
+                    <div className="contact-item">
+                   <p>
+                     <a href="tel:+254759811679"> call and whatsapp:+254 759 811 679</a>
+                     </p>
+                     </div>
                   </div>
                 </div>
 
